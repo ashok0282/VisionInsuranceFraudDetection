@@ -181,6 +181,6 @@ The study is limited by synthetic labels, potentially generator-specific signals
 - [Executed project notebook](notebook/VisionInsuranceFraudDetection.ipynb)
 - [Dataset guide](dataset/Dataset_Guide.md) and [dataset](dataset/VisionInsurance_claims_dataset.csv)
 - [Dependencies](requirements.txt)
-- Results, fitted pipeline and model metadata: `artifacts/`
+- Results, fitted pipeline and model metadata: `artifacts/
 
 Extract the complete submission package, install dependencies with `python -m pip install -r requirements.txt`, and run the notebook cells in order. The notebook regenerates results and requires no pre-existing split files. All 32 code cells completed in a fresh IPython process; outputs and plots were captured and notebook format validated. A separate Jupyter kernel could not start in the execution environment, so interactive execution on the user's machine was not independently tested. Saved-model reload predictions matched the original pipeline. Load only trusted joblib files with compatible dependencies.
